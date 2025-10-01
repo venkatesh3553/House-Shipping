@@ -1,0 +1,266 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.move-bg {
+    display: flex;
+}
+
+.move-div {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.move-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.from-to-req-div,
+.details-div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.from-head {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.from-add-pera {
+    margin-top: 0px;
+    color: gray;
+}
+
+.arrow-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px gainsboro;
+}
+
+.arrow-icon {
+    color: orangered;
+    font-size: 20px;
+}
+
+.req-pera {
+    color: orangered;
+    font-weight: bold;
+}
+
+.bhk {
+    font-size: 18px;
+    color: gray;
+}
+
+.icon {
+    color: orangered;
+    font-size: 24px;
+    margin-right: 4px;
+}
+
+.box {
+    accent-color: orangered;
+}
+
+.more-btn {
+    height: 40px;
+    width: 300px;
+    border: 1px solid orangered;
+    color: orangered;
+    border-radius: 7px;
+    outline: none;
+    background-color: transparent;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.quotes-btn {
+    height: 40px;
+    width: 300px;
+    border: none;
+    color: white;
+    background-color: orangered;
+    border-radius: 7px;
+    outline: none;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.disclaimer-div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.disclaimer-head {
+    font-size: 16px;
+    font-weight: bold;
+
+}
+
+.disclaimer-pera {
+    font-size: 14px;
+    color: gray;
+    margin-left: 10px;
+}
+
+.disclaimer-icon {
+    color: orangered;
+    margin-right: 10px;
+}
+
+hr {
+    border: none;
+    width: 100%;
+    height: 1px;
+    background-color: lightgray;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Additional information Style */
+
+.edit-info {
+    background-color: black;
+    color: white;
+    height: 36px;
+    width: 200px;
+    border: 0px;
+    outline: none;
+    border-radius: 5px;
+}
+
+.existing-home-info-head {
+    color: orangered;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+/* inventory Details style */
+.inventary-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.inventary-head {
+    color: orangered;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.show-inventory-btn {
+    background-color: transparent;
+    outline: none;
+    border: 0px;
+}
+
+.inventory-icon {
+    font-size: 18px;
+}
+
+.inventory-len {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: orangered;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.ul {
+    list-style-type: none;
+}
+
+.li {
+    color: gray;
+    margin: 0px;
+
+}
+
+.categoryItem-name {
+    margin-top: 0px;
+    margin-bottom: 0xp;
+}
+
+.category-name {
+    color: orangered;
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+
+.showInventoryDetails-div {
+    margin-left: 30px;
+}
+
+@media (max-width: 1024px) {
+    .move-bg {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .move-div {
+        flex: 1 1 100%;
+    }
+
+    .more-btn,
+    .quotes-btn,
+    .edit-info {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .showInventoryDetails-div {
+        margin-left: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .from-to-req-div,
+    .details-div {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .arrow-div {
+        height: 40px;
+        width: 40px;
+    }
+
+    .arrow-icon {
+        font-size: 16px;
+    }
+
+    .inventory-len {
+        height: 20px;
+        width: 20px;
+        font-size: 12px;
+    }
+
+    .category-name {
+        font-size: 18px;
+    }
+}

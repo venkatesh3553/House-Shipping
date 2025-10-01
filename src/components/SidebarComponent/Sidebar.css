@@ -1,0 +1,42 @@
+/* Sidebar.css */
+
+.sidebar-div {
+    width: 180px;              
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.sidebar-sub-div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    padding-left: 10px;
+}
+.sidebar-sub-div:hover{
+    border-left: 3px solid orangered;
+}
+.sidebar-head{
+    font-size: 13px;
+    margin-left: 10px;
+    color: gray;
+}
+.logout-btn{
+    background-color: transparent;
+    border: 0px;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: orangered;
+}
+.logout-icon{
+    font-size: 22px;
+    margin-right: 8px;
+    
+}
